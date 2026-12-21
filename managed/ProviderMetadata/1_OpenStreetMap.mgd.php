@@ -22,7 +22,7 @@ return [
       'weight' => 1,
     ],
     'metadata' => [
-      'argument' => ['geocoder.url', 'server.User-Agent:CiviCRM', 'server.Referrer'],
+      'argument' => ['geocoder.url', 'server.User-Agent:CiviCRM on ' . CIVICRM_UF_BASEURL, 'server.Referrer'],
       'required_config_fields' => ['url'],
       'is_enabled_on_install' => TRUE,
     ],

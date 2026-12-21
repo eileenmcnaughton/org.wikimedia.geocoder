@@ -71,7 +71,7 @@ class CRM_Utils_Geocode_GeocoderXyz extends CRM_Utils_Geocode_GeocoderCa {
 
     $query = 'https://' . self::$_server . '/' . $add;
     $client = new GuzzleHttp\Client();
-    $request = $client->request('GET', $query, ['timeout' => \Civi::settings()->get('http_timeout')]);
+    $request = $client->request('GET', $query, ['timeout' => (float) \Civi::settings()->get('http_timeout')]);
     $string = $request->getBody();
 
     libxml_use_internal_errors(TRUE);
